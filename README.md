@@ -33,3 +33,6 @@ Feel free to explore my projects and connect with me professionally.
 
 **Thank you for visiting my portfolio!**
 
+## Dashboard Preview
+
+![COVID-19 Dashboard](Dashboard-Screenshot.png)
