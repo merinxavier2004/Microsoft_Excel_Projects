@@ -28,11 +28,11 @@ This repository showcases my practical Excel projects, demonstrating my skills i
 ## 🎯 Objective
 To demonstrate practical data analytics skills through real-world datasets and Excel-based projects.
 
+## Dashboard Preview
+
+![COVID-19 Dashboard](Dashboard-Screenshot.png)
+
 ## 📬 Contact
 Feel free to explore my projects and connect with me professionally.
 
 **Thank you for visiting my portfolio!**
-
-## Dashboard Preview
-
-![COVID-19 Dashboard](Dashboard-Screenshot.png)
