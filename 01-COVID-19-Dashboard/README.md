@@ -38,5 +38,9 @@ This project presents a COVID-19 Data Analysis Dashboard developed using Microso
 - Continent-wise analysis helps compare the spread of COVID-19.
 - Top-country comparisons highlight recorded new cases and deaths.
 
+## Dashboard Preview
+
+![COVID-19 Dashboard](Dashboard-Screenshot.png)
+
 ## Conclusion
 This project demonstrates the use of Microsoft Excel for data analysis and dashboard development. It helped transform COVID-19 data into meaningful visual insights.
